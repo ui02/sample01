@@ -1,0 +1,32 @@
+/* =========================================================
+   SHARED PANELS
+   Update history (.left-panel), Tumblr feed, and memo
+   Common paper, border, and tape treatment lives here.
+   ========================================================= */
+
+.left-panel,
+.tumblr-section,
+.memo {
+  border: 1px solid var(--theme-line);
+  background:
+    linear-gradient(110deg, var(--memo-bg), var(--panel-wash) 75%),
+    url("../images/sozai/bg01.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Matching tape decoration for the three shared paper panels. */
+.left-panel::before,
+.tumblr-section::before,
+.memo::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 22px;
+  width: 55px;
+  height: 10px;
+  background: var(--maskingtape);
+  transform: rotate(-2deg);
+  pointer-events: none;
+}

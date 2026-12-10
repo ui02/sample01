@@ -1,0 +1,84 @@
+/* =========================================================
+   右ページ全体・グリッド配置
+   ========================================================= */
+
+.page-right {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: 12px 20px;
+  padding: 27px 34px 15px 37px;
+  border-radius: 0 13px 13px 0;
+  min-height: 0;
+  z-index: 1;
+}
+
+.right-footer {
+  position: absolute;
+  right: 34px;
+  bottom: 21px;
+  left: 37px;
+  grid-column: 1 / -1;
+  grid-row: 4;
+  align-self: end;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   INDEXタブ
+   ========================================================= */
+
+.index-tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  height: 83px;
+  padding: 6px 3px 6px 7px;
+  color: var(--main);
+  text-decoration: none;
+  border: 1px solid var(--tab-line);
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
+  box-shadow: 3px 3px 7px var(--tab-shadow);
+  writing-mode: vertical-rl;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  transition: width .18s ease, transform .18s ease;
+
+  background: var(--pale);
+}
+
+.index-tab.active {
+  background: var(--paper);
+}
+
+.index-tabs {
+  position: absolute;
+  top: 5%;
+  right: -34px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 39px;
+}
+
+.index-tab:hover {
+  width: 47px;
+  transform: translateX(5px);
+  color: var(--nav-hover);
+  background: var(--light-blue);
+}
+
+.index-tab span {
+  font-size: 8px;
+  opacity: .7;
+}
+
+/* DIARY（記事ページ）：タブの縦位置を調整 */
+body.diary-post-page .index-tabs {
+  top: 38px;
+}

@@ -1,0 +1,47 @@
+# ==================================================
+# MURMUR 2025
+# ==================================================
+- date: "2025-04-05"
+  text: |
+  images:
+    - "/assets/images/murmur/2025/04/779995631650537472_1.jpg"
+    - "/assets/images/murmur/2025/04/779995631650537472_0.jpg"
+    - "/assets/images/murmur/2025/04/779995631650537472_4.jpg"
+    - "/assets/images/murmur/2025/04/779995631650537472_6.jpg"
+
+- date: "2025-03-31"
+  text: |
+  images:
+    - "/assets/images/murmur/2025/03/779457427456294912_0.jpg"
+    - "/assets/images/murmur/2025/03/779457427456294912_1.jpg"
+    - "/assets/images/murmur/2025/03/779457427456294912_3.jpg"
+    - "/assets/images/murmur/2025/03/779457427456294912_5.jpg"
+    - "/assets/images/murmur/2025/03/779457427456294912_9.jpg"
+  tags:
+    - 日常　 
+  
+- date: "2025-02-24"
+  text: |
+    東京駅のポケモンストア、知らないうちに一階に移転してたー！見やすくなってハッピー
+  images:
+    - "/assets/images/murmur/2025/02/776315585034420224_0.jpg"
+  tags:
+    - 日常　 
+  
+- date: "2025-02-24"
+  text: |
+    日本橋tealのジェラートうまだった！！！ジェラートの写真は忘れた！！ホントはチョコプリン食べたかったんだけど時間なくてまたこんど！
+  images:
+    - "/assets/images/murmur/2025/02/776316736367689728_0.jpg"
+    - "/assets/images/murmur/2025/02/776316736367689728_2.jpg"
+    - "/assets/images/murmur/2025/02/776316736367689728_3.jpg"
+  tags:
+    - cafe　 
+  
+- date: "2025-01-11"
+  text: |
+    こういう休日が幸せすぎる
+  images:
+    - "/assets/images/murmur/2025/01/773919199766757376_0.jpg"
+  tags:
+    - 日常
