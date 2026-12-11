@@ -4,14 +4,13 @@ title: DAILY LIFE
 permalink: /tag/dailylife/
 ---
 
-<section class="diary-section">
+<section class="main-section">
   <div class="section-heading">
     <span class="heading-mark">✧</span>
     <h2>DAILY LIFE ENTRIES</h2>
-    <span class="heading-rule"></span>
   </div>
 
-  <div class="diary-entry-list">
+  <div class="entry-list">
     {% assign archive_posts = site.posts | sort: "date" | reverse %}
 
     {% for post in archive_posts %}

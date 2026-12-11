@@ -4,14 +4,13 @@ title: 2025 ARCHIVE
 permalink: /stanlog/2025/
 ---
 
-<section class="diary-section">
+<section class="main-section">
   <div class="section-heading">
     <span class="heading-mark">✧</span>
     <h2>2025 ENTRIES</h2>
-    <span class="heading-rule"></span>
   </div>
 
-  <div class="diary-entry-list">
+  <div class="entry-list">
     {% assign archive_posts = site.stanlog
       | where_exp: "post", "post.published != false"
       | where_exp: "post", "post.categories contains 'STANLOG'"

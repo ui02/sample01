@@ -23,41 +23,6 @@
   pointer-events: none;
 }
 
-
-/* =========================================================
-   SITE LOGO
-   ========================================================= */
-
-.site-logo {
-  position: absolute;
-  z-index: 3;
-  top: -28px;
-  left: -30px;
-  margin: 0;
-
-  transform: rotate(-9deg);
-
-  font-family: var(--font-logo);
-  font-size: clamp(62px, 7vw, 90px);
-  font-weight: normal;
-  line-height: 1;
-  letter-spacing: -4px;
-
-  pointer-events: none;
-}
-
-.site-logo a {
-  color: var(--logo-color);
-  text-decoration: none;
-  text-shadow: 2px 3px 0 var(--white);
-}
-
-.site-logo a:hover {
-  color: var(--logo-hover);
-  text-decoration: none;
-}
-
-
 /* =========================================================
    RANDOM PHOTO
    ========================================================= */
@@ -222,6 +187,10 @@
    LEFT NAVIGATION
    ARCHIVE / CATEGORY / TAGS
    ========================================================= */
+
+.left-nav {
+  margin-top: 30px;
+}
 
 .left-nav ul {
   display: flex;
