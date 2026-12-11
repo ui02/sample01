@@ -21,6 +21,8 @@
 .main-section .section-heading {
   margin-bottom: 10px;
   margin-top: 50px;
+  font-size: 30px;
+  text-align: center;
 }
 
 /* 記事一覧 */
