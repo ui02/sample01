@@ -120,10 +120,9 @@
 
 
 /* =========================================================
-   右ページ：メモ・カメラ（左列）
+   右ページ：メモ
    ========================================================= */
 
-/* メモとカメラを縦に並べる親要素 */
 .left-feature-column {
     display: flex;
     flex-direction: column;
@@ -133,7 +132,7 @@
     grid-row: 3;
     min-width: 0;
     min-height: 0;
-    padding-top: 12px;
+    padding: 50px 100px 50px 140px;
 }
 
 /* 画像とメモをまとめる親要素 */
@@ -154,7 +153,7 @@
     box-sizing: border-box;
     min-width: 0;
     margin: 0;
-    padding: 18px 18px 16px;
+    padding: 15px;
     transform: rotate(2deg);
     transform-origin: center top;
 }
@@ -174,7 +173,7 @@
 .memo h2 {
     margin-bottom: 10px;
     margin: 0;
-    color: var(--main);
+    color: var(--theme-blue);
     font-family: var(--font-heading);
     font-size: 16px;
     font-weight: 700;

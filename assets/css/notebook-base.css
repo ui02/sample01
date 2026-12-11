@@ -179,7 +179,7 @@ body.notebook-page a:visited {
 }
 
 .heading-mark {
-  color: var(--heading-icon);
+  color: var(--theme-blue);
   font-size: 19px;
 }
 

@@ -4,7 +4,7 @@
 
 .page-right {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0fr);
   grid-template-rows: auto auto minmax(0, 1fr) auto;
   gap: 12px 20px;
   padding-left: 50px;
@@ -35,13 +35,13 @@
   justify-content: center;
   align-items: center;
   height: 120px;
-  margin: 15px;
-  padding: 6px 3px 6px 7px;
+  margin: 15px 10px;
+  padding: 6px 5px;
   color: var(--main);
   text-decoration: none;
   border: 0px solid var(--tab-line);
   writing-mode: vertical-rl;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: .12em;
   transition: width .18s ease, transform .18s ease;
