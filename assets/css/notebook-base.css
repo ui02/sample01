@@ -55,10 +55,13 @@ body.notebook-page a:visited {
 
 .notebook-wrap {
   position: relative;
-  width: min(1180px, calc(100vw - 92px));
-  height: min(760px, calc(100vh - 44px));
-  min-height: 560px;
-  background-image:;
+  width: 933px;
+  height: 825px;
+  min-height: 0;
+
+  zoom: min(1,
+      calc((100vw - 92px) / 933px),
+      calc((100vh - 44px) / 825px));
 }
 
 .notebook {
@@ -68,11 +71,9 @@ body.notebook-page a:visited {
   height: 100%;
   overflow: visible;
   background-image: url("../images/sozai/journal01.png");
-  border: 1px solid var(--notebook-outline);
-  border-radius: 9px 13px 13px 9px;
-  box-shadow:
-    0 22px 55px var(--shadow),
-    0 3px 8px var(--shadow-light);
+  background-repeat: no-repeat;
+  background-size: 120% 120%;
+  background-position: center;
   position: relative;
 }
 
