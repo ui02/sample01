@@ -55,7 +55,7 @@
 .index-tabs {
   position: absolute;
   top: 5%;
-  right: -34px;
+  right: -3px;
   display: flex;
   flex-direction: column;
   width: 39px;
