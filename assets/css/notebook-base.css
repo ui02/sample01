@@ -182,6 +182,7 @@ body.notebook-page a:visited {
   grid-row: 1;
   min-width: 0;
   flex: 0 0 auto;
+  padding-right: 100px;
 }
 
 /* セクション見出し */

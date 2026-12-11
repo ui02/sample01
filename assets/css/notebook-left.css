@@ -87,7 +87,7 @@
   background: var(--theme-line);
   box-shadow: 0 4px 13px var(--photo-shadow);
 
-  transform: rotate(2deg);
+  transform: rotate(-4deg);
 }
 
 .random-photo-link {
@@ -181,6 +181,7 @@
 .updates {
   min-height: 145px;
   padding-bottom: 5px;
+  padding-top: 100px;
 }
 
 .updates-subtitle {
