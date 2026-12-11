@@ -9,9 +9,6 @@
   gap: 12px;
 
   padding-right: 25px;
-  border-right: 1px solid var(--theme-line);
-  border-radius: 9px 0 0 9px;
-  box-shadow: inset -7px 0 12px -13px var(--light);
   z-index: 1;
 }
 
@@ -22,9 +19,7 @@
   right: -4px;
   width: 7px;
   height: 0%;
-  background: linear-gradient(90deg,
-      var(--page-edge),
-      transparent);
+  background: transparent;
   pointer-events: none;
 }
 

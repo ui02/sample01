@@ -29,10 +29,10 @@ body {
 
 body.notebook-page {
   display: grid;
-  place-items: center;
+  place-items: start;
   min-height: 100vh;
   margin: 0;
-  padding: 22px 44px 22px 22px;
+  padding: 0;
   color: var(--ink);
   background: transparent;
   font-family: var(--font-body);
@@ -58,10 +58,11 @@ body.notebook-page a:visited {
   width: 1000px;
   height: 844px;
   min-height: 0;
+  margin: 0;
 
   zoom: min(
     1,
-    calc((100vw - 92px) / 1000px),
+    calc(100vw / 1000px),
     calc((100vh - 44px) / 844px)
   );
 }
