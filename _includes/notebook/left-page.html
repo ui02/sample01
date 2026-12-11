@@ -5,10 +5,10 @@
     <div class="page-kicker">
       <span></span>
       <span class="page-number">
-        {% if page.url == '/' %}❤00{% endif %}
-        {% if page.url contains '/diary/' %}❤01{% endif %}
-        {% if page.url contains '/stanlog/' %}❤02{% endif %}
-        {% if page.url contains '/travelog/' %}❤03{% endif %}
+        {% if page.url == '/' %}{% endif %}
+        {% if page.url contains '/diary/' %}{% endif %}
+        {% if page.url contains '/stanlog/' %}{% endif %}
+        {% if page.url contains '/travelog/' %}{% endif %}
       </span>
     </div>
   </div>
@@ -86,7 +86,7 @@
       <div class="updates-heading">
         <span class="updates-icon">⋆˙⟡</span>
         <h2 class="updates-title">UPDATES</h2>
-        <span class="updates-subtitle">更新履歴</span>
+        <span class="updates-subtitle"></span>
       </div>
 
       <ul class="update-list">
@@ -104,10 +104,10 @@
 
   <div class="pc-only">
     <div class="left-footer">
-      {% if page.url == '/' %}<span class="page-number">❤00</span>{% endif %}
-      {% if page.url contains '/diary/' %}<span class="page-number">❤01</span>{% endif %}
-      {% if page.url contains '/stanlog/' %}<span class="page-number">❤02</span>{% endif %}
-      {% if page.url contains '/travelog/' %}<span class="page-number">❤03</span>{% endif %}
+      {% if page.url == '/' %}<span class="page-number"></span>{% endif %}
+      {% if page.url contains '/diary/' %}<span class="page-number"></span>{% endif %}
+      {% if page.url contains '/stanlog/' %}<span class="page-number"></span>{% endif %}
+      {% if page.url contains '/travelog/' %}<span class="page-number"></span>{% endif %}
       <span></span>
     </div>
   </div>

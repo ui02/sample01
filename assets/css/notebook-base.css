@@ -33,13 +33,13 @@ body.notebook-page {
   min-height: 100vh;
   margin: 0;
   padding: 0;
-  color: var(--ink);
+  color: var(--theme-blue);
   background: transparent;
   font-family: var(--font-body);
 }
 
 body.notebook-page a {
-  color: var(--deep-blue);
+  color: var(--theme-blue);
   text-decoration: none;
   transition: color .2s ease;
 }
@@ -50,7 +50,7 @@ body.notebook-page a:hover {
 }
 
 body.notebook-page a:visited {
-  color: var(--deep-blue);
+  color: var(--theme-blue);
 }
 
 .notebook-wrap {
@@ -118,7 +118,7 @@ body.notebook-page a:visited {
 
 .section-heading h2 {
   margin: 0;
-  color: var(--main);
+  color: var(--theme-blue);
   font-family: var(--font-heading);
   font-weight: 700;
   letter-spacing: .08em;
@@ -136,8 +136,8 @@ body.notebook-page a:visited {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: var(--muted);
-  font-size: 10px;
+  color: var(--theme-blue);
+  font-size: 11px;
   letter-spacing: .16em;
   font-weight: 700;
 }
