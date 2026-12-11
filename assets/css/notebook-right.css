@@ -39,7 +39,6 @@
   padding: 6px 5px;
   color: var(--main);
   text-decoration: none;
-  border: 0px solid var(--tab-line);
   writing-mode: vertical-rl;
   font-size: 13px;
   font-weight: 700;
@@ -54,6 +53,7 @@
 
 .index-tab:hover {
   background: var(--theme-color-sub);
+  text-decoration: none;
 }
 
 .index-tab span {

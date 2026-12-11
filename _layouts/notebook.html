@@ -12,7 +12,7 @@
 </head>
 
 <body
-  class="notebook-page{% if page.layout == 'diary-post' %} diary-post-page{% endif %}{% if page.body_class %} {{ page.body_class }}{% endif %}">
+  class="notebook-page{% if page.url == '/' %} index-page{% else %} sub-page{% endif %}{% if page.layout == 'diary-post' %} diary-post-page{% endif %}{% if page.body_class %} {{ page.body_class }}{% endif %}">
 
   <main class="notebook-wrap">
 

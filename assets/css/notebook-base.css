@@ -72,8 +72,14 @@ body.notebook-page a:visited {
   height: 100%;
   box-sizing: border-box;
   overflow: visible;
-  background: url("../images/sozai/journal01.png") center / 100% 100% no-repeat;
   position: relative;
+  
+  background: url("../images/sozai/journal01.png") center / 100% 100% no-repeat;
+}
+
+/* index以外のページ */
+body.sub-page .notebook {
+  background-image: url("../images/sozai/journal02.png");
 }
 
 .page {
