@@ -7,8 +7,8 @@
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 220px minmax(0, 1fr) auto;
   gap: 12px;
-
-  padding-right: 25px;
+  padding-left: 15px;
+  padding-right: 50px;
   z-index: 1;
 }
 
