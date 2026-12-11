@@ -29,7 +29,7 @@ body {
 
 body.notebook-page {
   display: grid;
-  place-items: start;
+  place-items: center start;
   min-height: 100vh;
   margin: 0;
   padding: 0;
