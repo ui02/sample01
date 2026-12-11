@@ -40,8 +40,6 @@ body.notebook-page {
 
 body.notebook-page a {
   color: var(--theme-blue);
-  text-decoration: none;
-  transition: color .2s ease;
 }
 
 body.notebook-page a:hover {

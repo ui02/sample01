@@ -44,7 +44,7 @@
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .12em;
-  transition: width .18s ease, transform .18s ease;
+  transition: all 0.3s ease; 
   background: transparent;
 }
 
@@ -52,6 +52,14 @@
   background: var(--paper);
 }
 
+.index-tab:hover {
+  background: var(--theme-color-sub);
+}
+
+.index-tab span {
+  font-size: 8px;
+  opacity: .7;
+}
 .index-tabs {
   position: absolute;
   top: 70px;
@@ -59,17 +67,6 @@
   display: flex;
   flex-direction: column;
   width: 40px;
-}
-
-.index-tab:hover {
-  width: 47px;
-  transform: translateX(5px);
-  color: var(--nav-hover);
-}
-
-.index-tab span {
-  font-size: 8px;
-  opacity: .7;
 }
 
 /* DIARY（記事ページ）：タブの縦位置を調整 */
