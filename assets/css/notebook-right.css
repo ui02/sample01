@@ -34,7 +34,8 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 83px;
+  height: 120px;
+  margin: 15px;
   padding: 6px 3px 6px 7px;
   color: var(--main);
   text-decoration: none;
@@ -44,7 +45,6 @@
   font-weight: 700;
   letter-spacing: .12em;
   transition: width .18s ease, transform .18s ease;
-
   background: transparent;
 }
 
@@ -54,11 +54,11 @@
 
 .index-tabs {
   position: absolute;
-  top: 5%;
-  right: -3px;
+  top: 70px;
+  right: 60px;
   display: flex;
   flex-direction: column;
-  width: 39px;
+  width: 40px;
 }
 
 .index-tab:hover {

@@ -166,7 +166,8 @@ body.notebook-page a:visited {
   grid-row: 1;
   min-width: 0;
   flex: 0 0 auto;
-  padding-right: 100px;
+  padding-left: 300px;
+  padding-top: 10px;
 }
 
 /* セクション見出し */
