@@ -83,7 +83,7 @@ body.notebook-page a:visited {
   z-index: 1;
   min-width: 0;
   min-height: 0;
-  padding-top: 50px;
+  padding-top: 55px;
   padding-bottom: 30px;
   background: transparent;
 }
@@ -186,21 +186,4 @@ body.notebook-page a:visited {
   height: 1px;
   flex: 1;
   background: var(--theme-line);
-}
-
-/* =========================================================
-   3. 装飾
-   ========================================================= */
-
-/* マスキングテープ：日記タイトル用 */
-body.diary-post-page .diary-post-title::before {
-  content: "";
-  position: absolute;
-  left: 22px;
-  top: -9px;
-  width: 62px;
-  height: 17px;
-  background: var(--maskingtape);
-  transform: rotate(-4deg);
-  pointer-events: none;
 }

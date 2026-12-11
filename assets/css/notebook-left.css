@@ -7,8 +7,8 @@
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 220px minmax(0, 1fr) auto;
   gap: 12px;
-  padding-left: 15px;
-  padding-right: 50px;
+  padding-left: 10px;
+  padding-right: 60px;
   z-index: 1;
 }
 
@@ -167,7 +167,7 @@
 .left-panel {
   position: relative;
   margin: 0;
-  padding: 14px 17px;
+  padding: 5px 5px;
 
   color: var(--muted);
   font-family: var(--font-body);
@@ -180,8 +180,7 @@
 
 .updates {
   min-height: 145px;
-  padding-bottom: 5px;
-  padding-top: 100px;
+  margin-top: 100px;
 }
 
 .updates-subtitle {
