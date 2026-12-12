@@ -428,6 +428,7 @@ body.diary-post-page .page-right {
   display: grid;
   min-height: 0;
   overflow: hidden;
+  padding-top: 65px;
   padding-bottom: 70px;
 }
 
@@ -448,6 +449,8 @@ body.diary-post-page .diary-post-page {
   overflow-x: hidden;
   padding: 10px 10px 50px 10px;
   box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: var(--theme-blue) transparent;
 }
 
 
