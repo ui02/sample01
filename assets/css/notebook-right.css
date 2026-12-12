@@ -69,8 +69,3 @@
   width: 40px;
   z-index: 2;
 }
-
-/* DIARY（記事ページ）：タブの縦位置を調整 */
-body.diary-post-page .index-tabs {
-  top: 38px;
-}
