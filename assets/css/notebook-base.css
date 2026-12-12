@@ -43,9 +43,8 @@ body.notebook-page a {
 }
 
 body.notebook-page a:hover {
-  color: #fff;
-  background-color: var(--theme-blue);
-  text-decoration: none;
+  color: var(--nav-hover);
+  text-decoration: underline;
 }
 
 body.notebook-page a:visited {

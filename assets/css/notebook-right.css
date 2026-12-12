@@ -64,3 +64,9 @@
   width: 40px;
   z-index: 2;
 }
+
+.index-tabs a {
+  color: #fff;
+  background-color: var(--theme-blue);
+  text-decoration: none;
+}
