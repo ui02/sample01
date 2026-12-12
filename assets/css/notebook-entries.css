@@ -67,7 +67,7 @@
 
 /* 日付 */
 .diary-entry-date {
-  color: var(--date-accent);
+  color: var(--theme-blue);
   font: 700 13px var(--font-body);
   letter-spacing: .08em;
 }

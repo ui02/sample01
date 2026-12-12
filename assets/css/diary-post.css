@@ -159,14 +159,6 @@ body.diary-post-page .diary-post-meta {
   font-size: 12px;
 }
 
-body.diary-post-page .diary-post-meta time {
-  display: inline-block;
-  padding: 6px 22px;
-  background: var(--white);
-  border: 1px solid var(--theme-line);
-  border-radius: 20px;
-}
-
 body.diary-post-page .diary-post-categories,
 body.diary-post-page .diary-post-tags {
   display: inline-flex;
@@ -176,15 +168,14 @@ body.diary-post-page .diary-post-tags {
 }
 
 body.diary-post-page .diary-post-categories span,
-body.diary-post-page .diary-post-tags span {
+body.diary-post-page .diary-post-tags span,
+body.diary-post-page .diary-post-meta time {
   display: inline-block;
-  padding: 5px 11px;
+  padding: 5px 10px;
   color: var(--main);
-  background: var(--pale);
+  background: var(--white);
   border: 1px solid var(--theme-line);
   border-radius: 3px;
-  font-size: 12px;
-  line-height: 1.5;
 }
 
 
@@ -450,7 +441,7 @@ body.diary-post-page .diary-post-page {
   padding: 10px 10px 50px 10px;
   box-sizing: border-box;
   scrollbar-width: thin;
-  scrollbar-color: var(--theme-blue) transparent;
+  scrollbar-color: var(--muted) transparent;
 }
 
 

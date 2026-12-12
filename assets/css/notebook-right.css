@@ -51,11 +51,6 @@
   background: var(--paper);
 }
 
-.index-tab:hover {
-  background: var(--theme-color-sub);
-  text-decoration: none;
-}
-
 .index-tab span {
   font-size: 8px;
   opacity: .7;
