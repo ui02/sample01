@@ -16,6 +16,22 @@
 
   <main class="notebook-wrap">
 
+
+{% assign active_tab = '' %}
+
+{% if page.url == '/' %}
+  {% assign active_tab = 'index' %}
+{% elsif page.url contains '/diary/' %}
+  {% assign active_tab = 'diary' %}
+{% elsif page.url contains '/stanlog/' %}
+  {% assign active_tab = 'stanlog' %}
+{% elsif page.url contains '/travelog/' %}
+  {% assign active_tab = 'travelog' %}
+{% endif %}
+
+{% include notebook/tabs.html active=active_tab %}
+
+
     <div class="notebook" aria-label="My little notebook">
 
       {% if page.url == '/' %}
