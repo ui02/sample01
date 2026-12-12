@@ -65,7 +65,7 @@
   z-index: 2;
 }
 
-.index-tabs a {
+.index-tabs:hover {
   color: #fff;
   background-color: var(--theme-blue);
   text-decoration: none;

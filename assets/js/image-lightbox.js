@@ -25,20 +25,24 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function openLightbox(link) {
-    const gallery = link.closest(".image-gallery");
-    if (!gallery) return;
 
-    galleryImages = Array.from(
-      gallery.querySelectorAll("a[href]"),
-    ).filter((item) => item.querySelector("img"));
 
-    currentIndex = galleryImages.indexOf(link);
-    if (currentIndex < 0 || galleryImages.length === 0) return;
+function openLightbox(link) {
+  const article = link.closest("article.diary-post-page");
+  if (!article) return;
 
-    showImage(currentIndex);
-    dialog.showModal();
-  }
+  galleryImages = Array.from(
+    article.querySelectorAll(".image-gallery a[href]")
+  ).filter((item) => item.querySelector("img"));
+
+  currentIndex = galleryImages.indexOf(link);
+  if (currentIndex < 0 || galleryImages.length === 0) return;
+
+  showImage(currentIndex);
+  dialog.showModal();
+}
+
+
 
   document.addEventListener("click", (event) => {
     const link = event.target.closest(".image-gallery a");
