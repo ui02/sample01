@@ -51,6 +51,12 @@
   background: var(--paper);
 }
 
+.index-tab:hover {
+  color: #fff;
+  background-color: var(--theme-blue);
+  text-decoration: none;
+}
+
 .index-tab span {
   font-size: 8px;
   opacity: .7;
@@ -63,10 +69,4 @@
   flex-direction: column;
   width: 40px;
   z-index: 2;
-}
-
-.index-tabs:hover {
-  color: #fff;
-  background-color: var(--theme-blue);
-  text-decoration: none;
 }
