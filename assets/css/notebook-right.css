@@ -54,7 +54,7 @@
 .index-tab:hover {
   color: #fff !important;
   background-color: var(--theme-blue);
-  text-decoration: none;
+  text-decoration: none !important;
 }
 
 .index-tab span {
