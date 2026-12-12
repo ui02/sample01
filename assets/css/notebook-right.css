@@ -52,7 +52,7 @@
 }
 
 .index-tab:hover {
-  color: #fff;
+  color: #fff !important;
   background-color: var(--theme-blue);
   text-decoration: none;
 }
